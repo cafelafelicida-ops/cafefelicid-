@@ -276,22 +276,22 @@ export default function CafeDetailPage() {
                 {/* Benefits grid items */}
                 {([
                   {
-                    icon: (props: any) => <Award {...props} />,
+                    icon: (props: React.SVGProps<SVGSVGElement>) => <Award {...props} />,
                     title: "Calidad Premium",
                     description: "Café de especialidad seleccionado"
                   },
                   {
-                    icon: (props: any) => <Leaf {...props} />,
+                    icon: (props: React.SVGProps<SVGSVGElement>) => <Leaf {...props} />,
                     title: "100% Natural",
                     description: "Sin aditivos artificiales"
                   },
                   {
-                    icon: (props: any) => <Scale {...props} />,
+                    icon: (props: React.SVGProps<SVGSVGElement>) => <Scale {...props} />,
                     title: "Peso Exacto", 
                     description: "Empaque controlado"
                   },
                   {
-                    icon: (props: any) => <Coffee {...props} />,
+                    icon: (props: React.SVGProps<SVGSVGElement>) => <Coffee {...props} />,
                     title: "Tostado Artesanal",
                     description: "Proceso controlado"
                   }

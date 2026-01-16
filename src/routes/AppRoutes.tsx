@@ -6,7 +6,7 @@ import { ErrorBoundary } from 'react-error-boundary';
 import RootLayout from '@/layouts/RootLayout';
 
 // Lazy loading de páginas con manejo de errores
-const lazyLoad = (importPromise: Promise<any>) => 
+const lazyLoad = (importPromise: Promise<unknown>) => 
   React.lazy(() => 
     importPromise.catch((err) => {
       console.error('Error loading component:', err);

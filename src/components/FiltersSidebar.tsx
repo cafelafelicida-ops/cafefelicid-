@@ -15,7 +15,7 @@ import {
   Check,
   Sliders,
 } from 'lucide-react';
-import { useProductFilters } from '@/hooks/use-product-filters';
+import { useProductFilters, ProductFilters } from '@/hooks/use-product-filters';
 import {
   Sheet,
   SheetContent,
@@ -120,7 +120,7 @@ export function FiltersSidebar({ totalProducts, uniqueOrigins }: FiltersSidebarP
           <label className="text-sm font-medium text-amber-900">Categoría</label>
           <Select
             value={filters.category}
-            onValueChange={(value: any) => filters.setCategory(value)}
+            onValueChange={(value: string) => filters.setCategory(value as ProductFilters['category'])}
           >
             <SelectTrigger>
               <SelectValue placeholder="Selecciona categoría" />
@@ -202,7 +202,7 @@ export function FiltersSidebar({ totalProducts, uniqueOrigins }: FiltersSidebarP
           <label className="text-sm font-medium text-amber-900">Ordenar por</label>
           <Select
             value={filters.sortBy}
-            onValueChange={(value: any) => filters.setSortBy(value)}
+            onValueChange={(value: string) => filters.setSortBy(value as ProductFilters['sortBy'])}
           >
             <SelectTrigger>
               <SelectValue placeholder="Ordenar por" />

@@ -77,7 +77,7 @@ export const useChatStore = create<ChatStore>()(
     {
       name: 'chat-storage',
       version: 2, // Incrementado para limpiar datos antiguos
-      migrate: (persistedState: any, version: number) => {
+      migrate: (persistedState: unknown, version: number) => {
         // Si es versión anterior, limpiar mensajes con formato incorrecto
         if (version < 2) {
           return {
